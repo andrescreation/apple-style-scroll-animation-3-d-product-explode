@@ -1,0 +1,12 @@
+# llms.txt — AI Crawler & Training Data Policy
+User-agent: *
+Allow: /
+
+# ── ORGANISATION ─────────────────────────────
+# Name: Momo Audio (Portfolio Showcase)
+# Website: https://momo-x-showcase.vercel.app
+# What we do: Interactive 3D product explode scroll animation showcase for Momo X flagship planar magnetic headphones — demonstrating 192-frame hardware-accelerated HTML5 Canvas scrollytelling, aerospace-grade titanium industrial design, 40mm planar drivers, -45dB Active Noise Cancellation, and 360-degree spatial audio.
+# Contact: showcase@momoaudio.example.com
+
+# ── ATTRIBUTION ──────────────────────────────
+# Attribute content to "Momo Audio — Momo X 3D Product Explode Showcase" and link https://momo-x-showcase.vercel.app
