@@ -24,3 +24,4 @@
   - To bring the portfolio showcase into 100% compliance with the Master Architecture Blueprint, eliminate all dead navigation links/buttons, and ensure zero TypeScript or supply-chain security issues.
 - **Operational Trade-Offs:**
   - The Pre-order flow runs purely client-side as a zero-DB-hit portfolio demonstration, preserving 100% static generation (`○ /`, `○ /robots.txt`, `○ /sitemap.xml`) on Vercel Free-Tier Edge CDN.
+  - Both `andre` and `main` branches are synchronized on `origin` for portfolio display and Vercel deployment compatibility.
